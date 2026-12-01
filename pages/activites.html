@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <meta name="description" content="Balades à vélo, vols en montgolfière et golf autour du domaine de Chambord." />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>HOTEL CHAMBORD | Activités et loisirs sur le domaine et aux alentours</title>
+      <noscript><style>section{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-activites"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="Hôtel Chambord – accueil" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Afficher / masquer la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="reservation.html">Réservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a class="btn btn-outline-dark btn-sm me-lg-3 mb-2 mb-lg-0 text-nowrap" href="connexion.html">
+            <i class="fa-solid fa-user me-1"></i>Connexion
+          </a>
+          <form class="d-flex" role="search" method="get" action="recherche.html">
+            <input
+              class="form-control me-2"
+              type="search"
+              name="q"
+              placeholder="Rechercher"
+              aria-label="Rechercher"
+              required
+              minlength="2"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <main id="contenu" class="container-fluid" style="max-width: 1000px">
+      <section class="container-fluid mt-5 pt-4">
+        <h1>Les Activités à proximité de l'hôtel Chambord</h1>
+        <p class="lead">
+          Découvrez une variété d'activités et de loisirs à proximité de
+          l'hôtel Chambord. Que vous soyez amateur de nature, d'histoire ou de
+          gastronomie, il y en a pour tous les goûts.
+        </p>
+      </section>
+      <section class="container-fluid py-4">
+        <div id="carouselActivites" class="carousel slide carousel-fade" data-bs-ride="carousel" aria-label="Photos des activités">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselActivites" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositive 1"></button>
+            <button type="button" data-bs-target="#carouselActivites" data-bs-slide-to="1" aria-label="Diapositive 2"></button>
+            <button type="button" data-bs-target="#carouselActivites" data-bs-slide-to="2" aria-label="Diapositive 3"></button>
+            <button type="button" data-bs-target="#carouselActivites" data-bs-slide-to="3" aria-label="Diapositive 4"></button>
+          </div>
+          <div class="carousel-inner rounded">
+            <div class="carousel-item active">
+              <img src="../img/balade-velo.jpg" class="d-block w-100" alt="Groupe de cyclistes devant leurs vélos" />
+            </div>
+            <div class="carousel-item">
+              <img src="../img/mongolfiere-2.jpg" class="d-block w-100" alt="Préparation d'une montgolfière au lever du jour" />
+            </div>
+            <div class="carousel-item">
+              <img src="../img/golf.jpg" class="d-block w-100" alt="Parcours de golf" />
+            </div>
+            <div class="carousel-item">
+              <img src="../img/balade velo 2.jpg" class="d-block w-100" alt="Balade à vélo dans la forêt" />
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselActivites" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Précédent</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselActivites" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Suivant</span>
+          </button>
+        </div>
+      </section>
+      <!-- section : Spa (résumé + lien vers la page complète) -->
+      <section class="container-fluid py-4" id="spa">
+        <div class="card mb-3 m-auto border-0 shadow-sm">
+          <div class="row g-0">
+            <div class="col-md-5">
+              <img src="../img/spa-luxe.jpg" class="img-fluid rounded-start" alt="Espace bien-être du Spa du Château" style="height: 100%; object-fit: cover" loading="lazy" />
+            </div>
+            <div class="col-md-7">
+              <div class="card-body">
+                <span class="badge text-bg-dark mb-2">Bien-être</span>
+                <h2 class="card-title h4">Le Spa du Château</h2>
+                <p class="card-text">Prolongez votre séjour par une parenthèse de détente : notre équipe y dispense des soins de la gamme Anne Semonin dans un cadre d'exception, au cœur du Château.</p>
+                <ul class="mb-3">
+                  <li>3 cabines de soins (dont 2 doubles)</li>
+                  <li>Hammam, sauna et espace détente avec infusions</li>
+                  <li>Jacuzzi extérieur avec vue sur le château</li>
+                </ul>
+                <p class="card-text"><strong>Nos formules :</strong> Morning Spa dès 49&nbsp;€ · Demi-journée au spa 90&nbsp;€ · Parenthèse Déjeuner &amp; Spa 135&nbsp;€</p>
+                <div class="d-grid gap-2 d-md-flex">
+                  <a href="spa.html" class="btn btn-dark fw-bold">Découvrir le Spa</a>
+                  <a href="reservation.html" class="btn btn-outline-dark fw-bold">Réserver un soin</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container-fluid py-4">
+        <div class="card mb-3 m-auto border-0">
+          <div class="row g-0">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <img src="../img/balade-velo.jpg" class="img-fluid rounded" alt="Groupe de cyclistes avec leurs vélos électriques" style="height: 100%; object-fit: cover" loading="lazy" />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h2 class="card-title h4">Les balades à vélo</h2>
+                <p class="card-text">Explorez la réserve naturelle en empruntant ses nombreuses pistes cyclables. Le Domaine a balisé 20&nbsp;km d'itinéraires sécurisés, sans difficulté technique, adaptés à tous les niveaux et aux promenades en famille.</p>
+                <p class="card-text">L'hôtel met à votre disposition des vélos et des vélos électriques en location. Entre château Renaissance, forêt et faune sauvage (cerfs, chevreuils, mouflons…), les véloroutes « Les Châteaux à Vélo » et « La Loire à Vélo » traversent le domaine.</p>
+                <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESngEBxCJF19GGk3L0RrVgiSW94EByCzylvehJyaKJtojHd8qF5Hgy8766hjOsn8kkRgEFQMk7IWXJX7mOjTBCtEAdmAxaxklPUcwO_hr2HIL24MRxmzcBTa9hQKCbGlYgVOmrbtcYvFS7QFbS2wrYdgYT_3Wcgmq23Gso6FVRpCSP2Bd6MTrnVwDGJzGcD_lLvCqnWqVCgmpBXAfoFXphiw&ved=2ahUKEwiPn6KE3LGYAxUlK_sDHapJLRIQFnoECBwQAQ&uoh=2&usg=AOvVaw11sMUmeQy5C7Gpux25iJkc" class="btn btn-dark fw-bold">Louer un vélo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container-fluid py-4">
+        <div class="card mb-3 m-auto border-0">
+          <div class="row g-0 flex-column-reverse flex-md-row">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h2 class="card-title h4">Les vols en montgolfière</h2>
+                <p class="card-text">Accompagnés de pilotes expérimentés, survolez lentement l'un des plus beaux paysages du monde, mêlant nature sauvage et chefs-d'œuvre architecturaux, dans le plus grand silence.</p>
+                <p class="card-text">Des vols sont programmés tous les jours au lever et au coucher du soleil lorsque les conditions météorologiques sont optimales. Expérience adaptée à toute la famille.</p>
+                <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwiNvOWA3rGYAxVi83kEHbutNZUYACICCAEQCRoCd2Y&co=1&gclid=EAIaIQobChMIjbzlgN6xmAMVYvN5BB27rTWVEAAYASAAEgIc3vD_BwE&cid=CAASlwHkaNXLAcYAAEiZHVCH0_RDClLmMnEoemDocOuv8GgM5E6FligFmIB1YHZktrEq0QdP7dwkFiqMUqXbZRC4ks_-02C04jG_euHFnSfO_BiJptPXZkM9FTXijwwxDYYTt5JF12s0O3tLbAK54WVfotKeboxW34iZ03HYm2vh03OYApButcurEqrCOdC0EZRkNK6vOdQUOoGN&cce=2&sig=AOD64_1nMCtnctNm-VfgV3diVrH1F3pdbg&q&adurl&ved=2ahUKEwjxut-A3rGYAxVAKvsDHS49LDgQ0Qx6BAgREAE" class="btn btn-dark fw-bold">Réserver un vol</a>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3 mb-md-0">
+              <img src="../img/mongolfiere.jpg" class="img-fluid rounded" alt="Montgolfière survolant la Loire" style="height: 100%; object-fit: cover" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container-fluid py-4">
+        <div class="card mb-3 m-auto border-0">
+          <div class="row g-0">
+            <div class="col-md-4 mb-3 mb-md-0">
+              <img src="../img/golf.jpg" class="img-fluid rounded" alt="Parcours de golf" style="height: 100%; object-fit: cover" loading="lazy" />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h2 class="card-title h4">Le golf</h2>
+                <p class="card-text">Prolongez votre séjour sur le green : plusieurs parcours sont accessibles à quelques minutes de l'hôtel, dans un cadre de verdure idéal pour une partie en toute sérénité.</p>
+                <p class="card-text">La réception peut organiser vos départs et le prêt de matériel.</p>
+                <a href="contact.html" class="btn btn-dark fw-bold">Nous contacter</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container-fluid py-5 text-center">
+        <h2 class="h4">Une idée de séjour ?</h2>
+        <p>Réservez votre chambre et laissez notre équipe organiser vos activités.</p>
+        <a href="reservation.html" class="btn btn-dark fw-bold">Réserver mon séjour</a>
+      </section>
+    </main>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <div class="container d-flex justify-content-center reverse-order">
+        <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+        <div class="col-md-4 my-5 ps-4">
+          <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+          <div class="">
+            <h2 class="">Liens utiles</h2>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-dark"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a
+                  href="recrutement.html"
+                  class="text-decoration-none text-dark"
+                  >Recrutement</a
+                >
+              </li>
+              <li>
+                <a
+                  href="mentions-legales.html"
+                  class="text-decoration-none text-dark"
+                  >Mentions légales</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-protection-donnees.html"
+                  class="text-decoration-none text-dark"
+                  >Politique de protection des données</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-cookies.html"
+                  class="text-decoration-none text-dark"
+                  >Politique cookies</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- liens vers les réseaux sociaux -->
+          <h2 class="">Suivez-nous</h2>
+          <div class="mt-3 d-flex">
+            <a
+              href="https://www.facebook.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://www.instagram.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.twitter.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+        <!-- formulaire de contact-->
+        <div class="col-md-7 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="../php/contact.php"
+                style="max-width: 500px"
+                class="mx-auto needs-validation"
+                novalidate
+                data-form="contact"
+              >
+                <h2 class="mb-3">Contactez Nous</h2>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="your-name" class="form-label">Nom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-name"
+                      name="your-name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-surname" class="form-label">Prénom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="your-email"
+                      name="your-email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-subject" class="form-label"
+                      >Votre Sujet</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-subject"
+                      name="your-subject"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="your-message" class="form-label"
+                      >Votre Message</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="your-message"
+                      name="your-message"
+                      rows="5"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-6">
+                        <button
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Envoyer
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center">
+        &copy; 2026 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

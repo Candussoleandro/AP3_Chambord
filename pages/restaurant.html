@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>
+      HOTEL CHAMBORD | Le restaurant étoilé dans un cadre exceptionnel
+    </title>
+      <noscript><style>section{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-restaurant"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="Hôtel Chambord – accueil" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Afficher / masquer la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="reservation.html">Réservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a class="btn btn-outline-dark btn-sm me-lg-3 mb-2 mb-lg-0 text-nowrap" href="connexion.html">
+            <i class="fa-solid fa-user me-1"></i>Connexion
+          </a>
+          <form class="d-flex" role="search" method="get" action="recherche.html">
+            <input
+              class="form-control me-2"
+              type="search"
+              name="q"
+              placeholder="Rechercher"
+              aria-label="Rechercher"
+              required
+              minlength="2"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <main id="contenu" class="container-fluid" style="max-width: 1000px">
+      <!-- section : Présentation Restaurant  -->
+      <section>
+        <div class="container-fluid mt-5 pt-5">
+          <div class="row">
+            <div class="col-md-12">
+              <h1 class="">Salon, Saveurs et Gastronomie ...</h1>
+              <p class="">
+                Découvrez l'élégance et le confort de notre restaurant étoilé,
+                où chaque plat est une œuvre d'art culinaire. Que vous
+                choisissiez une entrée raffinée ou un dessert exquis, vous serez
+                immergé dans un cadre raffiné et apaisant, idéal pour profiter
+                de votre séjour au cœur du Château.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section : La Table seigneuriale  -->
+      <section class="container-fluid py-5">
+        <div class="card mb-3 m-auto border-0">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="../img/restaurant-ass-duo.jpg"
+                class="img-fluid rounded-start"
+                alt="Restaurant - Assiette Duo"
+                style="height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">La Table seigneuriale</h5>
+                <p class="card-text">
+                  La Table seigneuriale est l'endroit idéal pour savourer une
+                  cuisine raffinée dans un cadre élégant. Notre chef étoilé vous
+                  propose une carte inspirée des produits locaux et de saison,
+                  mettant en avant les saveurs authentiques de la région.
+                </p>
+                <p class="card-text">
+                  Laissez-vous tenter par nos plats signatures, préparés avec
+                  passion et savoir-faire. Que ce soit pour un déjeuner
+                  d'affaires ou un dîner romantique, La Table seigneuriale vous
+                  promet une expérience culinaire inoubliable.
+                </p>
+
+                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                  <a
+                    href="reservation.html?table=grand-saint-michel"
+                    class="btn btn-dark fw-bold btn-align-center"
+                    >Réserver</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- la carte du restaurant -->
+      <section>
+        <div class="container-fluid py-5">
+          <div class="row d-flex justify-content-center">
+            <div class="col-md-10 col-xl-8 text-center">
+              <h3 class="mb-4">Notre Carte</h3>
+              <p class="mb-4 pb-2 mb-md-5 pb-md-0">
+                Découvrez notre carte élaborée par notre chef étoilé, mettant en
+                avant les produits locaux et de saison.
+              </p>
+            </div>
+          </div>
+          <!-- carte des plats -->
+          <div class="row text-center">
+            <!-- vege -->
+            <div class="col-md-4 mb-5 mb-md-0">
+              <div class="card h-100 border-0 shadow">
+                <img
+                  src="../img/Assiette-vege.jpg"
+                  class="card-img-top"
+                  alt="Assiette Végétarienne"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Assiette Végétarienne</h5>
+                  <p class="card-text">
+                    Une délicieuse sélection de légumes de saison, accompagnée
+                    de sauces maison.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- viande -->
+            <div class="col-md-4 mb-5 mb-md-0">
+              <div class="card h-100 border-0 shadow">
+                <img
+                  src="../img/Assiette-viande.jpg"
+                  class="card-img-top"
+                  alt="Assiette Végétarienne"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Nos Plats de Viande</h5>
+                  <p class="card-text">
+                    Une sélection de viandes de qualité, grillées à la
+                    perfection et servies avec des accompagnements savoureux.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- dessert -->
+            <div class="col-md-4 mb-5 mb-md-0">
+              <div class="card h-100 border-0 shadow">
+                <img
+                  src="../img/Assiette-dessert.jpg"
+                  class="card-img-top"
+                  alt="Assiette Dessert"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Assiette Dessert</h5>
+                  <p class="card-text">
+                    Une sélection de desserts maison, alliant tradition et
+                    créativité.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section : Le salon  -->
+      <section class="container-fluid py-5">
+        <div class="card mb-3 m-auto border-0">
+          <div class="row g-0 reverse-order">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">Le Salon</h5>
+                <p class="card-text">
+                  Découvrez l'élégance et la diversité de notre salon, où chaque
+                  détail est pensé pour votre confort. Profitez d'un espace
+                  généreux avec des fauteuils confortables, une ambiance
+                  chaleureuse et une décoration raffinée.
+                </p>
+                <p class="card-text">
+                  Que vous souhaitiez déguster un cocktail, savourer un thé
+                  l'après-midi ou simplement vous détendre, notre salon vous
+                  offre un cadre idéal pour des moments de convivialité et de
+                  détente.
+                </p>
+              </div>
+            </div>
+            <!-- image -->
+            <div class="col-md-4">
+              <img
+                src="../img/Bar-salon.jpg"
+                class="img-fluid rounded-end"
+                alt="Restaurant - Assiette Duo"
+                style="height: 100%; object-fit: cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- section : les avis sur notre restaurant et notre Bar -->
+      <section class="container-fluid py-5">
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-10 col-xl-8 text-center">
+            <h3 class="mb-4">Témoignages</h3>
+            <p class="mb-4 pb-2 mb-md-5 pb-md-0">
+              Voici ce que nos clients pensent de notre restaurant et de notre
+              bar.
+            </p>
+          </div>
+        </div>
+
+        <div class="row text-center">
+          <div class="col-md-4 mb-5 mb-md-0">
+            <div class="d-flex justify-content-center mb-4">
+              <img
+                src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(1).webp"
+                class="rounded-circle shadow-1-strong"
+                width="150"
+                height="150"
+              />
+            </div>
+            <h5 class="mb-3">Maria Smantha</h5>
+            <h6 class="text-primary mb-3">Web Developer</h6>
+            <p class="px-xl-3">
+              <i class="fas fa-quote-left pe-2"></i>
+              Cuisine raffinée, beaucoup de saveur dans chacun des plats, une
+              réelle originalité sans être tape à l œil. Bravo et Merci.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center mb-0">
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star-half-alt fa-sm text-warning"></i>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-5 mb-md-0">
+            <div class="d-flex justify-content-center mb-4">
+              <img
+                src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(2).webp"
+                class="rounded-circle shadow-1-strong"
+                width="150"
+                height="150"
+              />
+            </div>
+            <h5 class="mb-3">Lisa Cudrow</h5>
+            <h6 class="text-primary mb-3">Graphic Designer</h6>
+            <p class="px-xl-3">
+              <i class="fas fa-quote-left pe-2"></i>
+              Un cadre agréable, un service attentionné et des plats savoureux.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center mb-0">
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-0">
+            <div class="d-flex justify-content-center mb-4">
+              <img
+                src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(9).webp"
+                class="rounded-circle shadow-1-strong"
+                width="150"
+                height="150"
+              />
+            </div>
+            <h5 class="mb-3">John Smith</h5>
+            <h6 class="text-primary mb-3">Marketing Specialist</h6>
+            <p class="px-xl-3">
+              <i class="fas fa-quote-left pe-2"></i>
+              La cuisine est délicieuse, le service impeccable et l'ambiance
+              chaleureuse. Un endroit parfait pour un dîner en amoureux ou un
+              repas en famille.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center mb-0">
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="fas fa-star fa-sm text-warning"></i>
+              </li>
+              <li>
+                <i class="far fa-star fa-sm text-warning"></i>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Accès protégé à la gestion des recettes -->
+    <div class="modal fade" id="modalAccesGestion" tabindex="-1"
+         aria-labelledby="titreModalAccesGestion" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <form id="formAccesGestion">
+            <div class="modal-header">
+              <h2 class="modal-title fs-5" id="titreModalAccesGestion">Accès à la gestion du restaurant</h2>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+            </div>
+            <div class="modal-body">
+              <label for="motDePasseGestion" class="form-label">Mot de passe</label>
+              <input type="password" class="form-control" id="motDePasseGestion"
+                     autocomplete="current-password" required>
+              <div id="erreurMotDePasseGestion" class="text-danger small mt-2" role="alert" hidden>
+                Mot de passe incorrect. Veuillez réessayer.
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Annuler</button>
+              <button type="submit" class="btn btn-dark">Accéder</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <div class="container d-flex justify-content-center reverse-order">
+        <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+        <div class="col-md-4 my-5 ps-4">
+          <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+          <div class="">
+            <h2 class="">Liens utiles</h2>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-dark"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a
+                  href="recrutement.html"
+                  class="text-decoration-none text-dark"
+                  >Recrutement</a
+                >
+              </li>
+              <li>
+                <a
+                  href="mentions-legales.html"
+                  class="text-decoration-none text-dark"
+                  >Mentions légales</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-protection-donnees.html"
+                  class="text-decoration-none text-dark"
+                  >Politique de protection des données</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-cookies.html"
+                  class="text-decoration-none text-dark"
+                  >Politique cookies</a
+                >
+              </li>
+                          <li class="mt-2">
+                <a href="#" class="text-decoration-none text-muted small"
+                   data-bs-toggle="modal" data-bs-target="#modalAccesGestion"
+                   aria-controls="modalAccesGestion">
+                  <i class="fa-solid fa-lock me-1"></i>Espace gestion du restaurant
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!-- liens vers les réseaux sociaux -->
+          <h2 class="">Suivez-nous</h2>
+          <div class="mt-3 d-flex">
+            <a
+              href="https://www.facebook.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://www.instagram.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.twitter.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+        <!-- formulaire de contact-->
+        <div class="col-md-7 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="../php/contact.php"
+                style="max-width: 500px"
+                class="mx-auto needs-validation"
+                novalidate
+                data-form="contact"
+              >
+                <h2 class="mb-3">Contactez Nous</h2>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="your-name" class="form-label">Nom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-name"
+                      name="your-name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-surname" class="form-label">Prénom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="your-email"
+                      name="your-email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-subject" class="form-label"
+                      >Votre Sujet</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-subject"
+                      name="your-subject"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="your-message" class="form-label"
+                      >Votre Message</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="your-message"
+                      name="your-message"
+                      rows="5"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-6">
+                        <button
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Envoyer
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center">
+        &copy; 2026 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+
+    <script>
+      // Remplacez A_MODIFIER par le mot de passe de votre choix.
+      // Un mot de passe stocké en JavaScript reste visible dans le code source.
+      const MOT_DE_PASSE_GESTION = "Leandro_Tyrone12";
+      const CLE_ACCES_GESTION = "hotelChambordAccesGestion";
+
+      document.getElementById("formAccesGestion").addEventListener("submit", function (event) {
+        event.preventDefault();
+        const saisie = document.getElementById("motDePasseGestion").value;
+        const erreur = document.getElementById("erreurMotDePasseGestion");
+        if (saisie === MOT_DE_PASSE_GESTION) {
+          sessionStorage.setItem(CLE_ACCES_GESTION, "autorise");
+          window.location.href = "gestion_restaurant.html";
+        } else {
+          erreur.hidden = false;
+          document.getElementById("motDePasseGestion").select();
+        }
+      });
+
+      document.getElementById("modalAccesGestion").addEventListener("hidden.bs.modal", function () {
+        document.getElementById("formAccesGestion").reset();
+        document.getElementById("erreurMotDePasseGestion").hidden = true;
+      });
+    </script>
+  </body>
+</html>

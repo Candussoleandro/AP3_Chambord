@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>HOTEL CHAMBORD | Recherche</title>
+      <noscript><style>section{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-legal"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="Hôtel Chambord – accueil" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Afficher / masquer la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="reservation.html">Réservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a class="btn btn-outline-dark btn-sm me-lg-3 mb-2 mb-lg-0 text-nowrap" href="connexion.html">
+            <i class="fa-solid fa-user me-1"></i>Connexion
+          </a>
+          <form class="d-flex" role="search" method="get" action="recherche.html">
+            <input
+              class="form-control me-2"
+              type="search"
+              name="q"
+              placeholder="Rechercher"
+              aria-label="Rechercher"
+              required
+              minlength="2"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <main id="contenu" class="container my-5" style="max-width: 800px">
+      <section class="py-4">
+        <h1 class="h2">Résultats de la recherche</h1>
+        <p>Recherche : <strong id="search-query"></strong></p>
+        <div id="search-results" aria-live="polite"></div>
+      </section>
+    </main>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <div class="container d-flex justify-content-center reverse-order">
+        <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+        <div class="col-md-4 my-5 ps-4">
+          <!-- liens vers les pages Contact et Accès : Recrutement, Mentions légales, Politique de protection, Politique cookies -->
+          <div class="">
+            <h2 class="">Liens utiles</h2>
+            <ul class="list-unstyled">
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-decoration-none text-dark"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a
+                  href="recrutement.html"
+                  class="text-decoration-none text-dark"
+                  >Recrutement</a
+                >
+              </li>
+              <li>
+                <a
+                  href="mentions-legales.html"
+                  class="text-decoration-none text-dark"
+                  >Mentions légales</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-protection-donnees.html"
+                  class="text-decoration-none text-dark"
+                  >Politique de protection des données</a
+                >
+              </li>
+              <li>
+                <a
+                  href="politique-cookies.html"
+                  class="text-decoration-none text-dark"
+                  >Politique cookies</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- liens vers les réseaux sociaux -->
+          <h2 class="">Suivez-nous</h2>
+          <div class="mt-3 d-flex">
+            <a
+              href="https://www.facebook.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://www.instagram.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.twitter.com"
+              class="btn btn-outline-dark me-2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+        <!-- formulaire de contact-->
+        <div class="col-md-7 my-5">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <form
+                method="post"
+                action="../php/contact.php"
+                style="max-width: 500px"
+                class="mx-auto needs-validation"
+                novalidate
+                data-form="contact"
+              >
+                <h2 class="mb-3">Contactez Nous</h2>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="your-name" class="form-label">Nom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-name"
+                      name="your-name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-surname" class="form-label">Prénom</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-surname"
+                      name="your-surname"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-email" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="your-email"
+                      name="your-email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="your-subject" class="form-label"
+                      >Votre Sujet</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="your-subject"
+                      name="your-subject"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="your-message" class="form-label"
+                      >Votre Message</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="your-message"
+                      name="your-message"
+                      rows="5"
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="row justify-content-md-end">
+                      <div class="col-md-6">
+                        <button
+                          type="submit"
+                          class="btn btn-dark w-100 fw-bold"
+                        >
+                          Envoyer
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="text-center">
+        &copy; 2026 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

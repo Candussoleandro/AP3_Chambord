@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>
+      HOTEL CHAMBORD | Gestion des recettes du restaurant
+    </title>
+      <script>
+      // Redirige vers la page publique si l'accès n'a pas été autorisé.
+      // Contrôle côté navigateur uniquement : une vraie protection nécessite un serveur.
+      if (sessionStorage.getItem("hotelChambordAccesGestion") !== "autorise") {
+        window.location.replace("restaurant.html");
+      }
+    </script>
+    <noscript><style>section{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-restaurant"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"
+          ><img src="../img/logo_Hotel_Chambord-all.png" alt="Hôtel Chambord – accueil" class="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Afficher / masquer la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse width-800"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="chambres.html">Chambres</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="restaurant.html">Restaurant</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="activites.html">Activités</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="avis.html">Avis</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="reservation.html">Réservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <a class="btn btn-outline-dark btn-sm me-lg-3 mb-2 mb-lg-0 text-nowrap" href="connexion.html">
+            <i class="fa-solid fa-user me-1"></i>Connexion
+          </a>
+          <form class="d-flex" role="search" method="get" action="recherche.html">
+            <input
+              class="form-control me-2"
+              type="search"
+              name="q"
+              placeholder="Rechercher"
+              aria-label="Rechercher"
+              required
+              minlength="2"
+            />
+            <button class="search-item btn" type="submit" aria-label="Search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <main id="contenu" class="container my-4">
+      <section>
+        <h2 class="mb-4">Gestion des Recettes</h2>
+
+        <form id="recipe-form" class="mb-4" novalidate>
+          <div class="mb-3">
+            <label for="recipe-name" class="form-label"
+              >Nom de la recette</label
+            >
+            <input
+              type="text"
+              id="recipe-name"
+              class="form-control"
+              placeholder="Entrez le nom de la recette"
+              required
+            />
+            <div class="invalid-feedback">Ce champ est obligatoire.</div>
+          </div>
+          <div class="mb-3">
+            <label for="recipe-ingredients" class="form-label"
+              >Ingrédients</label
+            >
+            <textarea
+              id="recipe-ingredients"
+              class="form-control"
+              rows="3"
+              placeholder="Listez les ingrédients"
+              required
+            ></textarea>
+            <div class="invalid-feedback">Ce champ est obligatoire.</div>
+          </div>
+          <div class="mb-3">
+            <label for="recipe-steps" class="form-label">Étapes</label>
+            <textarea
+              id="recipe-steps"
+              class="form-control"
+              rows="5"
+              placeholder="Décrivez les étapes de préparation"
+              required
+            ></textarea>
+            <div class="invalid-feedback">Ce champ est obligatoire.</div>
+          </div>
+          <div class="mb-3">
+            <label for="recipe-image" class="form-label"
+              >Image du dressage</label
+            >
+            <input
+              type="file"
+              id="recipe-image"
+              class="form-control"
+              accept="image/*"
+            />
+          </div>
+          <button type="submit" class="btn btn-primary">
+            Ajouter la recette
+          </button>
+        </form>
+        <!-- liste des recettes -->
+        <h3 class="mb-3">Liste des Recettes</h3>
+        <div class="row" id="recipe-list">
+          <!-- Recette 1 -->
+          <div class="col-md-4 mb-4">
+            <div class="card" data-recipe-card>
+              <img
+                src="../img/salade-cesar.jpg"
+                class="card-img-top"
+                alt="Recette 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Salade César</h5>
+                <p class="card-text" data-ingredients>
+                  <strong>Ingrédients :</strong><br />
+                  - 200g de laitue<br />
+                  - 100g de poulet grillé<br />
+                  - 50g de parmesan
+                </p>
+                <div class="accordion" id="accordionRecette1">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingRecette1">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseRecette1"
+                        aria-expanded="false"
+                        aria-controls="collapseRecette1"
+                      >
+                        Étapes
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseRecette1"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingRecette1"
+                      data-bs-parent="#accordionRecette1"
+                    >
+                      <div class="accordion-body">
+                        1. Laver et couper la laitue.<br />
+                        2. Ajouter le poulet grillé et le parmesan.<br />
+                        3. Assaisonner avec la sauce César.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <button class="btn btn-warning me-2">Modifier</button>
+                  <button class="btn btn-danger">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recette 2 -->
+          <div class="col-md-4 mb-4">
+            <div class="card" data-recipe-card>
+              <img
+                src="../img/salade-cesar.jpg"
+                class="card-img-top"
+                alt="Recette 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Salade César</h5>
+                <p class="card-text" data-ingredients>
+                  <strong>Ingrédients :</strong><br />
+                  - 200g de laitue<br />
+                  - 100g de poulet grillé<br />
+                  - 50g de parmesan
+                </p>
+                <div class="accordion" id="accordionRecette1">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingRecette1">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseRecette1"
+                        aria-expanded="false"
+                        aria-controls="collapseRecette1"
+                      >
+                        Étapes
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseRecette1"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingRecette1"
+                      data-bs-parent="#accordionRecette1"
+                    >
+                      <div class="accordion-body">
+                        1. Laver et couper la laitue.<br />
+                        2. Ajouter le poulet grillé et le parmesan.<br />
+                        3. Assaisonner avec la sauce César.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <button class="btn btn-warning me-2">Modifier</button>
+                  <button class="btn btn-danger">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recette 3 -->
+          <div class="col-md-4 mb-4">
+            <div class="card" data-recipe-card>
+              <img
+                src="../img/salade-cesar.jpg"
+                class="card-img-top"
+                alt="Recette 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Salade César</h5>
+                <p class="card-text" data-ingredients>
+                  <strong>Ingrédients :</strong><br />
+                  - 200g de laitue<br />
+                  - 100g de poulet grillé<br />
+                  - 50g de parmesan
+                </p>
+                <div class="accordion" id="accordionRecette1">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingRecette1">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseRecette1"
+                        aria-expanded="false"
+                        aria-controls="collapseRecette1"
+                      >
+                        Étapes
+                      </button>
+                    </h2>
+                    <div
+                      id="collapseRecette1"
+                      class="accordion-collapse collapse"
+                      aria-labelledby="headingRecette1"
+                      data-bs-parent="#accordionRecette1"
+                    >
+                      <div class="accordion-body">
+                        1. Laver et couper la laitue.<br />
+                        2. Ajouter le poulet grillé et le parmesan.<br />
+                        3. Assaisonner avec la sauce César.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-3">
+                  <button class="btn btn-warning me-2">Modifier</button>
+                  <button class="btn btn-danger">Supprimer</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- section : footer -->
+    <footer class="mt-5 shadow pt-5">
+      <p class="text-center">
+        &copy; 2026 Hôtel Chambord. Tous droits réservés.
+        <br />
+        <em class="avertissement-text"
+          >Attention ce site n'est pas à but commercial. Il est uniquement
+          destiné à des fins d'apprentissage.</em
+        >
+      </p>
+    </footer>
+
+    <!-- script javascript -->
+    <script src="../js/bootstrap.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
