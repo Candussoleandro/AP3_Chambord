@@ -1,0 +1,25 @@
+/* Page recrutement : styles limités aux composants de la page
+   (l'ancienne version redéfinissait body, header, footer et main pour tout le site) */
+.job-offer {
+  background: #fff;
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.job-offer h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+.job-offer p {
+  margin: 0.4rem 0;
+}
+.application-form {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.application-form h2 {
+  margin-top: 0;
+}

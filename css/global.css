@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+/* bandeau-bg */
+.bandeau-bg {
+  background-image: url("../img/chateau-2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-chambres */
+.bandeau-bg-chambres {
+  background-image: url("../img/chambre-1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-restaurant */
+.bandeau-bg-restaurant {
+  background-image: url("../img/salle_restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-SPA */
+.bandeau-bg-SPA {
+  background-image: url("../img/spa.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-activites */
+.bandeau-bg-activites {
+  background-image: url("../img/mongolfiere-2.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* bandeau-bg-checkin */
+.bandeau-bg-checkin {
+  background-image: url("../img/check-in.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 88vh;
+}
+/* Logo  */
+.logo {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+/* Navbar */
+.width-800 {
+  max-width: 800px;
+}
+/* placement perso card */
+.reverse-order {
+  flex-direction: column-reverse;
+}
+@media screen and (min-width: 768px) {
+  .reverse-order {
+    flex-direction: row;
+  }
+}
+/* transition des sections */
+section {
+  /* fait entrer les articles par la gauche */
+  transform: translatey(40%);
+  opacity: 0;
+  transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1), opacity 1.2s;
+  will-change: transform, opacity;
+}
+
+section.fade-in {
+  transform: translatey(0);
+  opacity: 1;
+}
+/* footer */
+.avertissement-text {
+  color: #555;
+  margin-top: 10px;
+  font-size: 0.7em;
+}
+
+/* ===== Bandeaux des nouvelles pages ===== */
+.bandeau-bg-recrutement {
+  background-image: url("../img/chef restaurant.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 60vh;
+}
+.bandeau-bg-connexion {
+  background-image: url("../img/chambre-chateau.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 50vh;
+}
+.bandeau-bg-legal {
+  background-image: url("../img/chateau-1.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 1rem 0;
+  z-index: 1;
+  height: 40vh;
+}
+
+/* ===== Accessibilité ===== */
+a:focus-visible,
+button:focus-visible,
+.form-control:focus-visible,
+.form-select:focus-visible {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 2000;
+  background: #212529;
+  color: #fff;
+  padding: 0.5rem 1rem;
+}
+.skip-link:focus {
+  left: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  section {
+    transition: none;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* ===== Responsive ===== */
+img {
+  max-width: 100%;
+}
+@media screen and (max-width: 991.98px) {
+  .width-800 {
+    max-width: 100%;
+  }
+  .bandeau-bg,
+  .bandeau-bg-chambres,
+  .bandeau-bg-restaurant,
+  .bandeau-bg-SPA,
+  .bandeau-bg-activites,
+  .bandeau-bg-checkin {
+    height: 55vh;
+  }
+}
+@media screen and (max-width: 575.98px) {
+  .bandeau-bg,
+  .bandeau-bg-chambres,
+  .bandeau-bg-restaurant,
+  .bandeau-bg-SPA,
+  .bandeau-bg-activites,
+  .bandeau-bg-checkin,
+  .bandeau-bg-recrutement {
+    height: 40vh;
+  }
+  .logo {
+    width: 110px;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  footer .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  footer .col-md-4,
+  footer .col-md-7 {
+    width: 100%;
+    padding-left: 0 !important;
+  }
+}
+
+/* ===== Formulaires ===== */
+.form-section {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.form-section h2 {
+  font-weight: 400;
+}
+.required-mark::after {
+  content: " *";
+  color: #dc3545;
+}
+.password-toggle {
+  cursor: pointer;
+}
+/* notation en étoiles (formulaire d'avis) */
+.star-rating {
+  display: inline-flex;
+  flex-direction: row-reverse;
+  gap: 0.25rem;
+}
+.star-rating input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.star-rating label {
+  font-size: 1.8rem;
+  color: #ced4da;
+  cursor: pointer;
+  line-height: 1;
+}
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #ffc107;
+}
+.star-rating input:focus-visible + label {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
+.star-rating-group .invalid-feedback {
+  display: none;
+}
+.was-validated .star-rating:has(input:invalid) ~ .invalid-feedback {
+  display: block;
+}
+
+/* ===== Bandeau cookies ===== */
+#cookie-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1080;
+  background: #212529;
+  color: #fff;
+  padding: 1rem;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.3);
+}
+#cookie-banner a {
+  color: #fff;
+}
+
+/* ===== Offres d'emploi ===== */
+.job-offer {
+  border-left: 4px solid #212529;
+}
